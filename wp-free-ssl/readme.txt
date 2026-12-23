@@ -1,11 +1,11 @@
 === SSLKit – Lightweight HTTPS, SSL Health, Security Headers & Free SSL ===
 Contributors: prasadkirpekar
 Donate link: https://paypal.me/prasadkirpekar
-Tags: ssl, https, ssl expiry monitor, mixed content fixer, security headers, free ssl, lets encrypt, hsts, force https
+Tags: ssl, https, free ssl, mixed content, security headers
 Requires at least: 5.8
 Tested up to: 6.8
 Requires PHP: 7.4
-Stable tag: 2.0.0
+Stable tag: 2.1.0
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -38,6 +38,12 @@ Whether your SSL certificate comes from your web host, Cloudflare, or Let's Encr
 
 Pricing: **$19 (1 site) / $39 (5 sites) / $69 (Unlimited sites)** — pay once, keep forever.
 
+= More Free Zero-Bloat Plugins by the Same Author =
+
+* **[Image Pilot](https://wordpress.org/plugins/imagepilot/) — Safe Media Cleaner & Local Image Optimizer:** Reclaim gigabytes of wasted disk space safely with a 4-layer storage audit, protected Quarantine, 1-click rollback, duplicate detection, and local GD/Imagick optimization.
+
+*Built by Prasad Kirpekar, creator of [WP Meta and Date Remover](https://wordpress.org/plugins/wp-meta-and-date-remover/) — trusted by 80,000+ WordPress sites.*
+
 == Installation ==
 
 1. Upload and activate **SSLKit** via **Plugins → Add New**.
@@ -64,6 +70,10 @@ Keys are stored inside a protected subdirectory in `wp-content/uploads/` guarded
 4. Tools — Environment diagnostics, JSON Health Endpoint, printable Client SSL Reports, WP-CLI commands, and Emergency Revert to HTTP.
 
 == Changelog ==
+
+= 2.1.0 =
+* Improved admin dashboard navigation and UI polish.
+* Updated plugin metadata and general WordPress admin refinements.
 
 = 2.0.0 =
 * Rebranded from **WP Free SSL** to **SSLKit** (slug unchanged for seamless updates).

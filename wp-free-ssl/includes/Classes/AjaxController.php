@@ -44,6 +44,9 @@ class AjaxController {
 			'sslkit_import_settings'    => 'importSettings',
 			'sslkit_regenerate_token'   => 'regenerateToken',
 			'sslkit_client_report'      => 'clientReport',
+			'sslkit_install_sibling'    => 'installSibling',
+			'sslkit_activate_sibling'   => 'activateSibling',
+			'sslkit_dismiss_promo'      => 'dismissPromo',
 		);
 
 		foreach ( $actions as $hook => $method ) {
@@ -513,5 +516,17 @@ class AjaxController {
 		$this->authorize();
 		$this->requirePro();
 		wp_send_json_success( SettingsTransfer::buildClientReport() );
+	}
+
+	public function installSibling(): void {
+		CrossPromo::ajaxInstallSibling();
+	}
+
+	public function activateSibling(): void {
+		CrossPromo::ajaxActivateSibling();
+	}
+
+	public function dismissPromo(): void {
+		CrossPromo::ajaxDismissPromo();
 	}
 }

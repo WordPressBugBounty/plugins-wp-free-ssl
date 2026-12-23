@@ -6,7 +6,7 @@
  * Description: Zero-bloat SSL health audit, expiry alerts, lockout-proof Force HTTPS, mixed-content fixer, safe security headers, and built-in free Let's Encrypt SSL generator (formerly WP Free SSL).
  * Author: Prasad Kirpekar
  * Author URI: https://profiles.wordpress.org/prasadkirpekar/
- * Version: 2.0.0
+ * Version: 2.1.0
  * Requires at least: 5.8
  * Requires PHP: 7.4
  * Text Domain: wp-free-ssl
@@ -16,7 +16,7 @@
 if ( !defined( 'ABSPATH' ) ) {
     exit;
 }
-define( 'SSLKIT_VERSION', '2.0.0' );
+define( 'SSLKIT_VERSION', '2.1.0' );
 define( 'SSLKIT_DIR', plugin_dir_path( __FILE__ ) );
 define( 'SSLKIT_URL', plugin_dir_url( __FILE__ ) );
 // Legacy constants kept for soft backward compatibility.
@@ -138,6 +138,7 @@ if ( function_exists( 'wfs_fs' ) ) {
                     'upgrade_url'    => ( $fs ? $fs->get_upgrade_url() : '' ),
                     'account_url'    => ( $fs ? $fs->get_account_url() : '' ),
                     'review_url'     => 'https://wordpress.org/support/plugin/wp-free-ssl/reviews/#new-post',
+                    'cross_promo'    => \SSLKit\Classes\CrossPromo::getClientConfig(),
                 );
                 wp_localize_script( 'sslkit-script-boot', 'SSLKitAdmin', $config );
                 echo '<div id="sslkit-app" class="sslkit-admin-page"></div>';
